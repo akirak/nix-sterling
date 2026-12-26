@@ -40,7 +40,7 @@
           # lib.fakeHash and the mismatch message from `nix build`.
           yarnDeps = pkgs.fetchYarnDeps {
             yarnLock = inputs.copeanddrag + "/yarn.lock";
-            hash = "sha256-Gt+D69n3xUiZDkV6yClL3mJFIAELl9JWPF49JYTdLH0=";
+            hash = "sha256-+LCogEChk/ys5+yFuiv2mYoh1MBFiz3EJk0mPnFFIOQ=";
           };
 
           mkWeb =

@@ -22,7 +22,7 @@ buildGoModule {
   pname = "${name}-launcher";
   inherit version;
   src = ./.;
-  vendorHash = "sha256-qWQM+DlW/9/JlAv9M7QBUch3wSeOQFVgGxmkIm29yAM=";
+  vendorHash = "sha256-Gt+D69n3xUiZDkV6yClL3mJFIAELl9JWPF49JYTdLH0=";
 
   nativeBuildInputs = [
     makeWrapper
