@@ -3,7 +3,7 @@
 
   inputs = {
     copeanddrag = {
-      url = "github:sidprasad/copeanddrag/";
+      url = "github:sidprasad/copeanddrag";
       flake = false;
     };
 
